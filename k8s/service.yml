@@ -4,7 +4,7 @@ metadata:
  name: Service
 spec:
  selector:
-  type: app
+  app: my-app
  type: LoadBalancer
  ports:
   - port: 80
